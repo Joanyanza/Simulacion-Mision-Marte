@@ -35,7 +35,12 @@ Proyecto de astrofísica computacional orientado al modelamiento y simulación d
 
 ## Resultados
 
-El modelo estima un tiempo de transferencia de aproximadamente 259 días entre la Tierra y Marte. También incluye una simulación animada de la trayectoria orbital y un análisis mediante interpolación con splines cúbicos.
+El modelo estima un tiempo de transferencia de aproximadamente 259 días entre la Tierra y Marte. También incluye una simulación animada de la trayectoria orbital y un análisis mediante interpolación con 
+splines cúbicos.
+
+## Animación de la misión
+
+![Trayectoria Tierra-Marte](mision_marte.gif)
 
 ## Limitaciones del modelo
 
